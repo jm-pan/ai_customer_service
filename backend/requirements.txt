@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+pydantic[email]
+python-multipart
+pymysql
+sqlalchemy
+chromadb
+hnswlib
+PyMuPDF
+httpx
